@@ -22,8 +22,8 @@
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
             <li class="bg-accent"><a href="./index.html">Accueil</a></li>
-            <li ><a href="./jeu.html">Jeu</a></li>
-            <li ><a href="./contact.html">Contact</a></li>
+            <li><a href="./jeu.html">Le jeu | Évasion</a></li>
+            <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
         <img src="/src/assets/images/logo.svg" alt="Logo" class="h-15 w-auto m-2" />
@@ -32,7 +32,7 @@
       <div class="navbar-center hidden lg:flex">
         <ul class="menu menu-horizontal px-1">
           <li class="bg-accent"><a href="./index.html">Accueil</a></li>
-          <li><a href="./jeu.html">Jeu</a></li>
+          <li><a href="./jeu.html">Le jeu | Évasion</a></li>
           <li><a href="./contact.html">Contact</a></li>
         </ul>
       </div>
@@ -69,11 +69,39 @@
   </header>
 
   <main>
+    <section class="hero min-h-screen" style="background-image: url(./src/assets/images/background-image.webp);">
+      <div class="hero-overlay bg-base-100/10"></div>
+      <div class="hero-content text-neutral-content text-center">
+        <div class="max-w-md">
+          <h1 class="mb-5 text-5xl font-bold font-titre">Évasion</h1>
+          <p class="mb-5 text-lg">
+            Enfermé au fond d'un donjon, trouvez la clé, déjouez le gardien et affrontez le monstre qui vous sépare de
+            la liberté.
+          </p>
+          <a href="https://mariam-elayyan.itch.io/evasion" class="btn btn-primary">Jouer maintenant</a>
+        </div>
+      </div>
+    </section>
+    <section class="flex flex-col items-center justify-center gap-5 p-20">
+      <h2 class="font-titre text-3xl">Lancement</h2>
+      <p class="text-center max-w-2xl">
+        Date de sortie : 10 décembre 2026.<br>
+        Plateforme : navigateur Web, sur ordinateur.<br>
+        Le jeu est présentement en version bêta. Il est gratuit et ne nécessite aucun téléchargement. <br>
+        Cliquez sur « Jouer maintenant » pour y accéder sur itch.io.
+      </p>
 
+      <div class="flex justify-center px-3 py-12">
+      <iframe frameborder="0" src="https://itch.io/embed-upload/21272185?color=333333" loading='lazy'
+        class="max-w-full " allowfullscreen="" width="640" height="380"><a
+          href="https://mariam-elayyan.itch.io/evasion">Play Evasion on itch.io</a></iframe>
+    </div>
+    </section>
+    
   </main>
 
   <footer>
-    <p>
+    <p class="text-center text-sm p-8">
       Projet étudiant réalisé par Mariam Elayyan. <br>
       Techniques d'intégration multimédia, Collège Montmorency. <br>
       Non affilié aux titulaires des droits.

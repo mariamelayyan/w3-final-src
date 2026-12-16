@@ -2,6 +2,18 @@
 @plugin "daisyui" {
   themes: light --default, dark;
 }
+@plugin "daisyui/theme" {
+  name: "light";
+  --color-base-100: #f3e7c9;    /* fond : parchemin */
+  --color-base-200: #e8d7ae;
+  --color-base-300: #d6bf8c;
+  --color-base-content: #2e2117; /* texte : brun foncé */
+  --color-primary: #7a1f1f;      /* boutons : rouge sang */
+  --color-primary-content: #fdf6e3;
+  --color-accent: #b8892e;       /* page active : or vieilli */
+  --color-accent-content: #1f1508;
+  
+}
 @import "lucide-static/font/lucide.css";
 @import "@fontsource/medievalsharp";
 @import "@fontsource/alegreya-sans";
