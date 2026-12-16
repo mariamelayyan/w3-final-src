@@ -1,5 +1,4 @@
 import './style.css'
-import { gsap } from "gsap";
 import './gsap.js'
 
 const interrupteur = document.querySelector(".theme-controller")

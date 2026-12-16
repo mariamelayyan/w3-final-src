@@ -1,12 +1,14 @@
 <!doctype html>
 <html lang="fr" data-theme="light">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Evasion</title>
-  </head>
-  <body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le jeu | Évasion</title>
+</head>
+
+<body>
 
   <header>
     <div class="navbar bg-base-100 shadow-sm">
@@ -19,9 +21,9 @@
             </svg>
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-            <li ><a href="./index.html">Accueil</a></li>
-            <li class="bg-accent"><a href="./jeu.html">Le jeu | Évasion</a></li>
-            <li ><a href="./contact.html">Contact</a></li>
+            <li><a href="./index.html">Accueil</a></li>
+            <li class="bg-accent"><a href="./jeu.html">Jeu</a></li>
+            <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
         <img src="/src/assets/images/logo.svg" alt="Logo" class="h-15 w-auto m-2" />
@@ -29,9 +31,9 @@
       </div>
       <div class="navbar-center hidden lg:flex">
         <ul class="menu menu-horizontal px-1">
-          <li ><a href="./index.html">Accueil</a></li>
-          <li class="bg-accent"><a href="./jeu.html">Le jeu | Évasion</a></li>
-          <li ><a href="./contact.html">Contact</a></li>
+          <li><a href="./index.html">Accueil</a></li>
+          <li class="bg-accent"><a href="./jeu.html">Jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
         </ul>
       </div>
       <div class="navbar-end gap-5">
@@ -67,7 +69,40 @@
   </header>
 
   <main>
+    <section class="flex flex-col items-center justify-center gap-5 px-4 py-12 text-center">
+      <h1 class="text-5xl font-bold font-titre">L'univers d'Évasion</h1>
+      <p>Évasion est un jeu d'aventure médiéval au style low-poly. Vous incarnez un prisonnier enfermé dans un donjon
+        sombre, gardé par des ennemis redoutables. Votre seul but : retrouver la liberté.</p>
+    </section>
+    <section class="flex flex-col items-center justify-center gap-5 px-4 py-12">
+      <h2 class="text-3xl font-bold font-titre">Le parcours du joueur</h2>
+      <div>
+        <ol class="steps steps-vertical">
+          <li class="step step-primary">La cellule : trouvez la clé pour sortir.</li>
+          <li class="step step-primary">Le gardien : attirez-le dans la trappe et récupérez son armure.</li>
+          <li class="step step-primary">Le monstre : affrontez-le pour vous évader.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="flex flex-col items-center justify-center gap-5 px-4 py-12">
+      <h2 class="text-3xl font-bold font-titre">Les contrôles</h2>
+      <div>
+        <ul class="flex flex-col gap-4">
+          <li>Sauter : <kbd class="kbd">Espace</kbd></li>
+          <li>Se déplacer : <kbd class="kbd">W</kbd> <kbd class="kbd">A</kbd> <kbd class="kbd">S</kbd> <kbd
+              class="kbd">D</kbd> OU <kbd class="kbd"><span class="icon-arrow-left"></span></kbd> <kbd class="kbd"><span
+                class="icon-arrow-up"></span></kbd> <kbd class="kbd"><span class="icon-arrow-down"></span></kbd> <kbd
+              class="kbd"><span class="icon-arrow-right"></span></kbd></li>
+          <li>Courir : <kbd class="kbd">Shift</kbd></li>
+          <li>Attaquer : <kbd class="kbd gap-1"><span class="icon-mouse"></span> Clic droit</kbd></li>
+          <li>Pause : <kbd class="kbd">Échap</kbd></li>
+        </ul>
+      </div>
+    </section>
 
+    <section class="px-4 py-12 text-center">
+      <h2 class="text-3xl font-bold font-titre">Galerie</h2>
+    </section>
   </main>
 
   <footer>
@@ -77,7 +112,8 @@
       Non affilié aux titulaires des droits.
     </p>
   </footer>
- 
-    <script type="module" src="/src/main.js"></script>
-  </body>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>
