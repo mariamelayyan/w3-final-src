@@ -1,6 +1,6 @@
 import PhotoSwipeLightbox from "photoswipe/lightbox"
-import PhotoSwipe from "photoswipe"
 import "photoswipe/style.css"
+
 import capture1 from './assets/images/capture-1.webp'
 import capture2 from './assets/images/capture-2.webp'
 import capture3 from './assets/images/capture-3.webp'
