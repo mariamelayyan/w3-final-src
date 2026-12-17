@@ -73,17 +73,24 @@
       <h1 class="text-5xl font-bold font-titre">L'univers d'Évasion</h1>
       <p>Évasion est un jeu d'aventure médiéval au style low-poly. Vous incarnez un prisonnier enfermé dans un donjon
         sombre, gardé par des ennemis redoutables. Votre seul but : retrouver la liberté.</p>
-      <video class="w-full max-w-4xl rounded-box" controls loop preload="none" poster="./src/assets/images/capture-6.webp">
+      <video class="w-full max-w-4xl rounded-box" controls loop preload="none"
+        poster="./src/assets/images/capture-6.webp">
         <source src="./src/assets/videos/bande-annonce.mp4" type="video/mp4">
       </video>
     </section>
     <section class="flex flex-col items-center justify-center gap-5 px-4 py-12">
       <h2 class="text-3xl font-bold font-titre">Le parcours du joueur</h2>
-      <div>
-        <ol class="steps steps-vertical">
-          <li class="step step-primary">La cellule : ramassez les 15 cristaux pour obtenir la clé et sortir.</li>
-          <li class="step step-primary">Le gardien : attirez-le dans la trappe et récupérez son armure.</li>
-          <li class="step step-primary">Le monstre : affrontez-le pour vous évader.</li>
+
+      <div class="parcours relative">
+        <svg class="absolute left-0 top-0 w-8 h-80 overflow-visible text-primary" viewBox="0 0 32 320" fill="none"
+          aria-hidden="true">
+          <path d="M16 32 C 40 70, 40 122, 16 160 S -8 250, 16 288" stroke="currentColor" stroke-width="4"
+            stroke-linecap="round" />
+        </svg>
+        <ol class="relative flex flex-col gap-16">
+          <li class="flex items-center gap-4 py-4"><span class="badge badge-primary size-8 rounded-full">1</span>La cellule : ramassez les 15 cristaux pour obtenir la clé et sortir.</li>
+          <li class="flex items-center gap-4 py-4"><span class="badge badge-primary size-8 rounded-full">2</span>Le gardien : attirez-le dans la trappe et récupérez son armure.</li>
+          <li class="flex items-center gap-4 py-4"><span class="badge badge-primary size-8 rounded-full">3</span>Le monstre : affrontez-le pour vous évader.</li>
         </ol>
       </div>
     </section>
@@ -129,7 +136,7 @@
   </main>
 
   <footer>
-    <p class="text-center text-sm p-8">
+    <p class="text-center text-sm p-8 mt-12">
       Projet étudiant réalisé par Mariam Elayyan. <br>
       Techniques d'intégration multimédia, Collège Montmorency. <br>
       Non affilié aux titulaires des droits.
