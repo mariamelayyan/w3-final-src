@@ -39,7 +39,6 @@ if (document.querySelector("#galerie")) {
             start: "top 80%",
             end: "bottom 60%",
             scrub: 1,
-            markers: true,
         }
     })
     gsap.from("#galerie a", {
