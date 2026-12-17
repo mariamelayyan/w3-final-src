@@ -1,6 +1,7 @@
 import './style.css'
 import './gsap.js'
 import "./contact.js"
+import "./galerie.js"
 
 const interrupteur = document.querySelector(".theme-controller")
 

@@ -23,6 +23,7 @@
     "daisy": "^0.2.0",
     "gsap": "^3.15.1",
     "lucide-static": "^1.87.0",
+    "photoswipe": "^5.4.4",
     "tailwindcss": "^4.3.5"
   }
 }
