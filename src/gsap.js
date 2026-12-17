@@ -3,6 +3,8 @@ import { ScrollTrigger } from "gsap/ScrollTrigger"
 gsap.registerPlugin(ScrollTrigger)
 import { DrawSVGPlugin } from "gsap/DrawSVGPlugin"
 gsap.registerPlugin(DrawSVGPlugin)
+import { SplitText } from "gsap/SplitText"
+gsap.registerPlugin(SplitText)
 
 if (document.querySelector(".hero")) {
     const timeline = gsap.timeline({ defaults: { duration: 0.8, ease: "power2.out" } })
@@ -32,7 +34,7 @@ if (document.querySelector("#galerie")) {
     gsap.from(".parcours path", {
         drawSVG: 0,
         ease: "power1.inOut",
-        scrollTrigger: { 
+        scrollTrigger: {
             trigger: ".parcours",
             start: "top 80%",
             end: "bottom 60%",
@@ -50,5 +52,18 @@ if (document.querySelector("#galerie")) {
             end: "90% 90%",
             toggleActions: "play none none reverse",
         },
+    })
+}
+
+const titre = document.querySelector("h1")
+
+if (document.querySelector("#galerie") && titre) {
+    document.fonts.ready.then(() => {
+        const decoupe = SplitText.create(titre, { type: "words, chars" })
+        gsap.from(decoupe.chars, { 
+            y: 15,
+            autoAlpha: 0,
+            stagger: 0.05,
+        })
     })
 }
