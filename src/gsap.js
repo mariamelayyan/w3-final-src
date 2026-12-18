@@ -59,7 +59,7 @@ const titre = document.querySelector("h1")
 if (document.querySelector("#galerie") && titre) {
     document.fonts.ready.then(() => {
         const decoupe = SplitText.create(titre, { type: "words, chars" })
-        gsap.from(decoupe.chars, { 
+        gsap.from(decoupe.chars, {
             y: 15,
             autoAlpha: 0,
             stagger: 0.05,

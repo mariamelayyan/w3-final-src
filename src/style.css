@@ -1,7 +1,9 @@
 @import "tailwindcss";
+
 @plugin "daisyui" {
   themes: light --default, dark;
 }
+
 @plugin "daisyui/theme" {
   name: "light";
   default: false;
@@ -28,10 +30,12 @@
   --color-error: oklch(53.9% 0.148 22.700);
   --color-error-content: oklch(100% 0.089 25);
 }
+
 @import "lucide-static/font/lucide.css";
 @import "@fontsource/medievalsharp";
 @import "@fontsource/alegreya-sans";
 @import "@fontsource/alegreya-sans/700.css";
+
 @theme {
   --font-titre: "MedievalSharp", cursive;
   --font-sans: "Alegreya Sans", sans-serif;
